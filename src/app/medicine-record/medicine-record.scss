@@ -1,0 +1,57 @@
+.wraper_div {
+  background-color: #ddd;
+  padding: 2rem;
+}
+
+table {
+  width: 100%;
+}
+
+.btn-custom {
+  background-color: #4066ff;
+  color: white;
+  border: none;
+  padding: 15px 2rem;
+  margin-bottom: 2rem;
+  font-size: 15px;
+  border-radius: 2px;
+  text-transform: uppercase;
+}
+
+button {
+  cursor: pointer;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.expiry-warning {
+  background-color: #ffcccc;padding: 5px;
+    border-radius: 2px;
+}
+.low-stock {
+  background-color: #fff3cd;padding: 5px;
+    border-radius: 2px;
+}
+
+/*********************************************************** Mobile & Tablet Responsive ********************************************************/
+
+@media (max-width: 992px) {
+  .form-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+ 
+@media (max-width: 576px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}
+ 
+mat-form-field {
+  width: 100%;
+}
